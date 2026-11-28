@@ -37,6 +37,10 @@ file = "config/create-server.toml"
 hash = "8cfe94e37b371a472855cc303a382a1b4683ec98e233a95242e5f2ec31f69b65"
 
 [[files]]
+file = "config/create_enchantment_industry-server.toml"
+hash = "8d9906c440d61a0904ae09a0408dd5cd32ec14ed7e4ee671e2ee33a810d7f749"
+
+[[files]]
 file = "config/curios-client.toml"
 hash = "f1e31eed2ff11e1c6eda6517dc8b24dabd5b752ba1f8a3503c5ce750af1fc7b4"
 
@@ -132,10 +136,6 @@ hash = "11cdd50ade194ded67a72c40c95f810ce166760c02d87e9c9deae1ede4ae8f49"
 [[files]]
 file = "config/unbreakables-common.toml"
 hash = "bd6ca01c133c29860782e2e9e698d4063bbeb236cc7680550c7d495536afe4f3"
-
-[[files]]
-file = "defaultconfigs/create_enchantment_industry-server.toml"
-hash = "84fb2d3e6af9c76b6950f12007b0800ad96d67075a9338ae0b72514574921024"
 
 [[files]]
 file = "icon.png"

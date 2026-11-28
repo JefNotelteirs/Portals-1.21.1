@@ -1,6 +1,0 @@
-# Psycho Gaming 2027: no enchantment levels above vanilla maximums.
-# Copied into each world's serverconfig the first time Create: Enchantment Industry loads there; missing keys get defaults.
-[enchantments]
-	# Super Enchanting and Super Forging may not raise levels past the vanilla max.
-	blazeEnchanterMaxLevelExtension = 0
-	blazeForgerMaxLevelExtension = 0
