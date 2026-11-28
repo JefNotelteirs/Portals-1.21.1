@@ -134,6 +134,10 @@ file = "config/unbreakables-common.toml"
 hash = "bd6ca01c133c29860782e2e9e698d4063bbeb236cc7680550c7d495536afe4f3"
 
 [[files]]
+file = "defaultconfigs/create_enchantment_industry-server.toml"
+hash = "84fb2d3e6af9c76b6950f12007b0800ad96d67075a9338ae0b72514574921024"
+
+[[files]]
 file = "icon.png"
 hash = "72c3dad7c71cb3248e447537ccf1cac36fc60451335f5f56c2971f0110f5c5a5"
 
@@ -184,6 +188,16 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "3b8895369640b2a52d3e05f7186185ba6798e44d513f11c5427a0fe9c16769e9"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
 metafile = true
 
 [[files]]
