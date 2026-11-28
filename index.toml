@@ -34,7 +34,7 @@ hash = "1c632f62c30f4e1223669267196d2ff1a2c03e400bf565ff4fe81e20c7cd2bdf"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "8cfe94e37b371a472855cc303a382a1b4683ec98e233a95242e5f2ec31f69b65"
+hash = "16ae10362cbdd5665c57930bcc1902b2c77d9a55b68f38fe677932a0ebd35e27"
 
 [[files]]
 file = "config/create_enchantment_industry-server.toml"
@@ -123,7 +123,7 @@ hash = "39e1269b6b3cec623ab69a170ee184c7504c302968c0213ccfbb0dcec71e3964"
 
 [[files]]
 file = "config/simulated-server.toml"
-hash = "4eb8a653258d8f7aa303fa77c34df800785b543116d5bc41ae613adec8000202"
+hash = "74ceaca226933e2471df76e5f6a8b1d0e2e339754419fd7c0c8f37fb3b90d243"
 
 [[files]]
 file = "config/twilightforest-client.toml"
